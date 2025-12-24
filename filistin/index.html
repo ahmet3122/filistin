@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Filistin Topluluğu resmi web sitesi. Filistin tarihi, kültürü, sanatı ve güncel topluluk haberleri. Özgürlük, umut ve onur.">
+    <meta name="keywords" content="Filistin, Palestine, Kudüs, Mescid-i Aksa, Kültür, Sanat, Topluluk, Özgürlük">
+    <meta name="author" content="Filistin Topluluğu">
+    <title>Filistin Topluluğu | Özgürlük ve Umut</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Music Player -->
+    <div class="music-player">
+        <div class="music-info">
+            <span class="music-title">Palestinian Heritage</span>
+            <span class="music-status">Paused</span>
+        </div>
+        <button id="play-btn" class="play-btn"><i class="fas fa-play"></i></button>
+        <!-- Dummy Audio Source -->
+        <audio id="bg-music" loop>
+            <source src="#" type="audio/mp3">
+            <!-- No actual file to avoid 404, JS will simulate or user can add file -->
+        </audio>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">FILISTIN</a>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#hero" class="nav-link">Ana Sayfa</a></li>
+                <li><a href="#about" class="nav-link">Hakkımızda</a></li>
+                <li><a href="#gallery" class="nav-link">Galeri</a></li>
+                <li><a href="#culture" class="nav-link">Kültür</a></li>
+                <li><a href="#community" class="nav-link">Topluluk</a></li>
+                <li><a href="#contact" class="nav-link">İletişim</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Özgürlük, Umut ve Onur</h1>
+            <p class="hero-subtitle">Filistin halkının direnişini, kültürünü ve hikayesini dünyaya anlatıyoruz.</p>
+            <div class="hero-buttons">
+                <a href="#community" class="btn">Topluluğa Katıl</a>
+                <a href="#about" class="btn btn-secondary">Hikayemiz</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text reveal">
+                    <h2 class="section-title">Köklerimiz ve Geleceğimiz</h2>
+                    <p style="margin-bottom: 20px; font-size: 1.1rem; color: #555;">
+                        Filistin, sadece bir coğrafya değil, binlerce yıllık bir mirasın, direnişin ve inancın adıdır.
+                        Toprağa kök salmış zeytin ağaçları gibi, halkımız da bu topraklara bağlılıkla yaşamaktadır.
+                    </p>
+                    <p style="color: #666;">
+                        Amacımız, Filistin'in zengin tarihini, canlı kültürünü ve haklı davasını en modern ve etkili
+                        yollarla
+                        dünyaya duyurmaktır. Sanat, edebiyat ve toplumsal dayanışma ile sesimizi yükseltiyoruz.
+                    </p>
+                </div>
+                <!-- Placeholder text image or generated code image could be here, simply text for now or maybe code block representation -->
+                <div class="about-image reveal">
+                    <!-- We use hero image again for demo purpose if we don't have another, but CSS handles layout. 
+                         Actually, let's leave it empty or put a nice quote card since we have limited images. -->
+                    <div
+                        style="background-color: var(--color-black); color: white; padding: 40px; border-radius: 20px; height: 100%; display: flex; align-items: center; justify-content: center; text-align: center;">
+                        <h3 style="color: white; font-family: var(--font-heading); font-style: italic;">"Biz hayatta
+                            kalmayı seviyoruz, eğer bir yolunu bulursak."</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Culture Section -->
+    <section id="culture" class="section culture-section">
+        <div class="culture-bg"></div>
+        <div class="container culture-content">
+            <h2 class="section-title culture-title reveal">Kültürel Miras</h2>
+            <p class="reveal">Nakışlardan mutfağa, şiirden mimariye uzanan zengin bir yolculuk.</p>
+
+            <div class="cards-grid">
+                <div class="card reveal"
+                    style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); color: white;">
+                    <div class="card-content">
+                        <h3 class="card-title" style="color: white;">Tatreez Sanatı</h3>
+                        <p class="card-text" style="color: #ccc;">Filistinli kadınların ilmek ilmek işlediği, her
+                            motifin bir hikaye anlattığı geleneksel nakış sanatı.</p>
+                    </div>
+                </div>
+                <div class="card reveal"
+                    style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); color: white;">
+                    <div class="card-content">
+                        <h3 class="card-title" style="color: white;">Zeytin Hasadı</h3>
+                        <p class="card-text" style="color: #ccc;">Barışın ve bereketin simgesi zeytin ağaçları, toprağa
+                            olan bağlılığımızın en güçlü kanıtıdır.</p>
+                    </div>
+                </div>
+                <div class="card reveal"
+                    style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); color: white;">
+                    <div class="card-content">
+                        <h3 class="card-title" style="color: white;">Edebiyat ve Şiir</h3>
+                        <p class="card-text" style="color: #ccc;">Mahmoud Darwish ve Ghassan Kanafani gibi ustaların
+                            kaleminden dökülen direniş şiirleri.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section">
+        <div class="container">
+            <h2 class="section-title reveal">Görsel Hafıza</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item reveal">
+                    <img src="assets/images/gallery1.png" alt="Mescid-i Aksa Detay" onclick="openLightbox(this)">
+                    <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gallery-item reveal">
+                    <img src="assets/images/gallery2.png" alt="Zeytin Ağacı" onclick="openLightbox(this)">
+                    <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gallery-item reveal">
+                    <img src="assets/images/gallery3.png" alt="Kudüs Sokakları" onclick="openLightbox(this)">
+                    <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+                <!-- Reusing Hero Image for a 4th slot to balance grid if needed, or just 3 is fine -->
+                <div class="gallery-item reveal">
+                    <img src="assets/images/hero.png" alt="Kudüs Genel" onclick="openLightbox(this)">
+                    <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <span class="close-btn">&times;</span>
+        <img id="lightbox-img" class="lightbox-content">
+        <div id="caption"></div>
+    </div>
+
+    <!-- Community News -->
+    <section id="community" class="section">
+        <div class="container">
+            <h2 class="section-title reveal">Topluluk ve Güncellemeler</h2>
+            <div class="cards-grid">
+                <div class="card reveal">
+                    <div class="card-image" style="background-image: url('assets/images/community/gathering.png');">
+                    </div>
+                    <div class="card-content">
+                        <span
+                            style="color: var(--color-red); font-size: 0.8rem; font-weight: 700; text-transform: uppercase;">Yaklaşan
+                            Etkinlik</span>
+                        <h3 class="card-title">Büyük Buluşma ve Kermes</h3>
+                        <p class="card-text">Geleneksel lezzetlerin sunulacağı, gelirinin Filistinli çocuklara
+                            bağışlanacağı dayanışma kermesimize bekliyoruz.</p>
+                        <a href="#" class="card-link">Konum ve Saat &rarr;</a>
+                    </div>
+                </div>
+                <div class="card reveal">
+                    <div class="card-image" style="background-image: url('assets/images/gallery3.png');"></div>
+                    <!-- Reuse market image for education/social mix -->
+                    <div class="card-content">
+                        <span
+                            style="color: var(--color-green); font-size: 0.8rem; font-weight: 700; text-transform: uppercase;">Eğitim
+                            Desteği</span>
+                        <h3 class="card-title">Geleceğin Liderleri Programı</h3>
+                        <p class="card-text">Filistinli üniversite öğrencilerine yönelik mentorluk ve burs programı
+                            başvuruları başladı.</p>
+                        <a href="#" class="card-link">Başvuru Yap &rarr;</a>
+                    </div>
+                </div>
+                <div class="card reveal">
+                    <div class="card-image"
+                        style="background-image: url('assets/images/pattern.png'); background-size: cover;"></div>
+                    <!-- Reuse pattern -->
+                    <div class="card-content">
+                        <span
+                            style="color: var(--color-black); font-size: 0.8rem; font-weight: 700; text-transform: uppercase;">Gönüllü
+                            Çağrısı</span>
+                        <h3 class="card-title">Dijital Hafıza Arşivi</h3>
+                        <p class="card-text">Tarihi belgeleri ve sözlü tarih kayıtlarını dijitalleştirmek için teknik
+                            ekip arkadaşları arıyoruz.</p>
+                        <a href="#" class="card-link">Detaylı Bilgi &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    </div>
+    </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <h2 class="section-title reveal" style="color: white; border-color: white;">Bizimle İletişime Geçin</h2>
+            <div class="contact-wrapper reveal">
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" required placeholder=" ">
+                        <label for="name">Adınız Soyadınız</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" required placeholder=" ">
+                        <label for="email">E-posta Adresiniz</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" required placeholder=" " rows="4"></textarea>
+                        <label for="message">Mesajınız</label>
+                    </div>
+                    <button type="submit" class="btn">Gönder</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">FILISTIN</div>
+
+            <p style="max-width: 600px; color: #999;">
+                Bu web sitesi, Filistin davasını onurlandırmak ve küresel farkındalığı artırmak amacıyla topluluk
+                tarafından oluşturulmuştur.
+            </p>
+
+            <div class="social-links">
+                <a href="#" class="social-link">Instagram</a>
+                <a href="#" class="social-link">Twitter</a>
+                <a href="#" class="social-link">YouTube</a>
+            </div>
+
+            <div class="copyright">
+                &copy; 2025 Filistin Topluluğu. Tüm hakları saklıdır.
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
